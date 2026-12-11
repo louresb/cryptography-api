@@ -1,3 +1,5 @@
+<!-- readme-language: en-US -->
+
 # CryptographyAPI
 
 [![.NET Build](https://github.com/louresb/cryptography-api/actions/workflows/dotnet-build.yml/badge.svg)](https://github.com/louresb/cryptography-api/actions/workflows/dotnet-build.yml)
